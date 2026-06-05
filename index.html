@@ -1,0 +1,1672 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>C-Fitness Centre</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="gym, fitness center, Kollamkode, Kanyakumari, body building, personal training, cardio, crossfit" name="keywords">
+    <meta content="C-Fitness Center - The best gym and fitness center in Kollamkode, Kanyakumari District, Tamil Nadu." name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.png" rel="icon" type="image/png">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Flaticon Font -->
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Rajdhani:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body class="bg-white">
+    <!-- Preloader -->
+    <div id="preloader">
+        <img src="img/logo.png" alt="C-Fitness" style="height:80px; margin-bottom:15px;">
+        <div class="loader-ring"></div>
+        <p>LOADING...</p>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scrollProgress"></div>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919677446616?text=Hi%20C-Fitness%20Centre!%20I%20would%20like%20to%20know%20more%20about%20your%20gym%20membership." class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Call Floating Button -->
+    <a href="tel:+919677446616" class="call-float" title="Call Us">
+        <i class="fas fa-phone-alt"></i>
+    </a>
+
+    <!-- Navbar Start -->
+    <div class="container-fluid p-0 nav-bar">
+        <nav class="navbar navbar-expand-lg bg-none navbar-dark py-3">
+            <a href="#" class="navbar-brand d-flex align-items-center" onclick="showSection('home'); return false;">
+                <img src="img/logo.png" alt="C-Fitness Centre" style="height: 70px; margin-right: 10px;">
+                <h1 class="m-0 display-4 font-weight-bold text-uppercase text-white">C-Fitness</h1>
+            </a>
+            <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+                <div class="navbar-nav ml-auto p-4 bg-secondary">
+                    <a href="#" class="nav-item nav-link active" data-section="home" onclick="showSection('home'); return false;">Home</a>
+                    <a href="#" class="nav-item nav-link" data-section="about" onclick="showSection('about'); return false;">About Us</a>
+                    <a href="#" class="nav-item nav-link" data-section="features" onclick="showSection('features'); return false;">Our Features</a>
+                    <a href="#" class="nav-item nav-link" data-section="classes" onclick="showSection('classes'); return false;">Classes</a>
+                    <a href="#" class="nav-item nav-link" data-section="gallery" onclick="showSection('gallery'); return false;">Gallery</a>
+                    <a href="#" class="nav-item nav-link" data-section="contact" onclick="showSection('contact'); return false;">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <!-- Navbar End -->
+
+
+    <!-- ==================== HOME SECTION ==================== -->
+    <div class="section active" id="section-home">
+
+        <!-- Carousel Start -->
+        <div class="container-fluid p-0">
+            <div id="blog-carousel" class="carousel slide" data-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img class="w-100" src="img/carousel-1.jpg" alt="Image">
+                        <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                            <h3 class="hero-subtitle text-primary m-0">C-Fitness Centre</h3>
+                            <div class="hero-divider"></div>
+                            <h2 class="hero-title display-1 m-0 mt-2 mt-md-3 text-white">TRANSFORM <span>YOUR</span> BODY</h2>
+                            <p class="hero-tagline mt-3 mb-0 d-none d-md-block">Push Your Limits &bull; Build Your Strength &bull; Own Your Power</p>
+                            <a href="#" class="hero-btn btn btn-lg btn-outline-light mt-3 mt-md-5" onclick="showSection('contact'); return false;">Join Us Now</a>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img class="w-100" src="img/carousel-2.jpg" alt="Image">
+                        <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                            <h3 class="hero-subtitle text-primary m-0">C-Fitness Centre</h3>
+                            <div class="hero-divider"></div>
+                            <h2 class="hero-title display-1 m-0 mt-2 mt-md-3 text-white">GET <span>BODY</span> IN SHAPE</h2>
+                            <p class="hero-tagline mt-3 mb-0 d-none d-md-block">Train Hard &bull; Stay Focused &bull; Never Give Up</p>
+                            <a href="#" class="hero-btn btn btn-lg btn-outline-light mt-3 mt-md-5" onclick="showSection('contact'); return false;">Join Us Now</a>
+                        </div>
+                    </div>
+                </div>
+                <a class="carousel-control-prev" href="#blog-carousel" data-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </a>
+                <a class="carousel-control-next" href="#blog-carousel" data-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </a>
+            </div>
+        </div>
+        <!-- Carousel End -->
+
+
+        <!-- Gym Class Start -->
+        <div class="container gym-class mb-5">
+            <div class="row px-3">
+                <div class="col-md-6 p-0">
+                    <div class="gym-class-box d-flex flex-column align-items-end justify-content-center bg-primary text-right text-white py-5 px-5">
+                        <i class="flaticon-six-pack"></i>
+                        <h3 class="display-4 mb-3 text-white font-weight-bold">Body Building</h3>
+                        <p>
+                            Build your dream physique with our expert trainers and state-of-the-art equipment at C-Fitness Center.
+                            Personalized workout plans designed to help you achieve maximum muscle growth and strength.
+                        </p>
+                        <a href="#" class="btn btn-lg btn-outline-light mt-4 px-4" onclick="showSection('contact'); return false;">Join Now</a>
+                    </div>
+                </div>
+                <div class="col-md-6 p-0">
+                    <div class="gym-class-box d-flex flex-column align-items-start justify-content-center bg-secondary text-left text-white py-5 px-5">
+                        <i class="flaticon-bodybuilding"></i>
+                        <h3 class="display-4 mb-3 text-white font-weight-bold">Muscle Building</h3>
+                        <p>
+                            Sculpt and define your muscles with targeted training programs. Our certified trainers will guide you
+                            through progressive overload techniques for optimal muscle development and toning.
+                        </p>
+                        <a href="#" class="btn btn-lg btn-outline-light mt-4 px-4" onclick="showSection('contact'); return false;">Join Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Gym Class End -->
+
+
+        <!-- About Start -->
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img class="img-fluid mb-4 mb-lg-0" src="img/about.jpg" alt="Image">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-4 font-weight-bold mb-4">About C-Fitness Center</h2>
+                    <p>Your premier fitness destination in Kollamkode, Kanyakumari District. We are committed to helping you achieve your fitness goals with world-class equipment and expert guidance.</p>
+                    <div class="row py-2">
+                        <div class="col-sm-6">
+                            <i class="flaticon-barbell display-2 text-primary"></i>
+                            <h4 class="font-weight-bold">Certified GYM Center</h4>
+                            <p>Professional equipment and certified trainers for your fitness journey</p>
+                        </div>
+                        <div class="col-sm-6">
+                            <i class="flaticon-medal display-2 text-primary"></i>
+                            <h4 class="font-weight-bold">Trusted by 500+ Members</h4>
+                            <p>Join our growing community of fitness enthusiasts in Kollamkode</p>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-lg px-4 btn-outline-primary" onclick="showSection('about'); return false;">Learn More</a>
+                </div>
+            </div>
+        </div>
+        <!-- About End -->
+
+
+        <!-- Features Start -->
+        <div class="container-fluid my-5">
+            <div class="row">
+                <div class="col-lg-4 p-0">
+                    <div class="d-flex align-items-center bg-secondary text-white px-5" style="min-height: 300px;">
+                        <i class="flaticon-training display-3 text-primary mr-3"></i>
+                        <div class="">
+                            <h2 class="text-white mb-3">Progression</h2>
+                            <p>Track your fitness journey with structured programs that ensure consistent progress and measurable results.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 p-0">
+                    <div class="d-flex align-items-center bg-primary text-white px-5" style="min-height: 300px;">
+                        <i class="flaticon-weightlifting display-3 text-secondary mr-3"></i>
+                        <div class="">
+                            <h2 class="text-white mb-3">Workout</h2>
+                            <p>Customized workout plans tailored to your body type and goals. From strength training to cardio, we cover it all.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 p-0">
+                    <div class="d-flex align-items-center bg-secondary text-white px-5" style="min-height: 300px;">
+                        <i class="flaticon-treadmill display-3 text-primary mr-3"></i>
+                        <div class="">
+                            <h2 class="text-white mb-3">Nutrition</h2>
+                            <p>Get expert diet and nutrition guidance to complement your training and maximize your results.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Features End -->
+
+
+        <!-- GYM Feature Start -->
+        <div class="container feature pt-5">
+            <div class="d-flex flex-column text-center mb-5">
+                <h4 class="text-primary font-weight-bold">Why Choose C-Fitness?</h4>
+                <h4 class="display-4 font-weight-bold">Benefits of Joining C-Fitness Center</h4>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/feature-1.jpg" alt="Image">
+                            <i class="flaticon-barbell"></i>
+                        </div>
+                        <div class="col-sm-7">
+                            <h4 class="font-weight-bold">Expert Training Guidance</h4>
+                            <p>Our certified trainers provide personalized video instructions and live demonstrations to perfect your form and maximize your results safely.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/feature-2.jpg" alt="Image">
+                            <i class="flaticon-training"></i>
+                        </div>
+                        <div class="col-sm-7">
+                            <h4 class="font-weight-bold">Flexible Schedule</h4>
+                            <p>With morning and evening sessions available Monday through Saturday, we fit perfectly into your daily routine. Plan your workouts around your life.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/feature-3.jpg" alt="Image">
+                            <i class="flaticon-trends"></i>
+                        </div>
+                        <div class="col-sm-7">
+                            <h4 class="font-weight-bold">Modern Equipment</h4>
+                            <p>State-of-the-art gym equipment including cardio machines, free weights, cable machines, and functional training zones for a complete workout experience.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/feature-4.jpg" alt="Image">
+                            <i class="flaticon-support"></i>
+                        </div>
+                        <div class="col-sm-7">
+                            <h4 class="font-weight-bold">Supportive Community</h4>
+                            <p>Join a motivating community of fitness enthusiasts in Kollamkode. Our members support and inspire each other to push beyond their limits every day.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- GYM Feature End -->
+
+
+        <!-- Subscribe Start -->
+        <div class="subscribe container-fluid my-5 py-5 text-center">
+            <h4 class="display-4 text-white font-weight-bold mt-5 mb-3">Subscribe to C-Fitness Updates</h4>
+            <p class="text-white mb-4">Get fitness tips, class schedules, and special offers delivered to your inbox</p>
+            <form class="form-inline justify-content-center mb-5">
+                <div class="input-group">
+                    <input type="text" class="form-control-lg" placeholder="Your Email">
+                    <div class="input-group-append">
+                        <button class="btn btn-primary" type="submit">Subscribe</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <!-- Subscribe End -->
+
+
+        <!-- Class Timetable Start -->
+        <div class="container gym-feature py-5">
+            <div class="d-flex flex-column text-center mb-5">
+                <h4 class="text-primary font-weight-bold">Class Timetable</h4>
+                <h4 class="display-4 font-weight-bold">Working Hours and Class Time</h4>
+            </div>
+            <div class="tab-class">
+                <ul class="nav nav-pills justify-content-center mb-4">
+                    <li class="nav-item">
+                        <a class="nav-link active" data-toggle="pill" href="#home-class-all">All Classes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-toggle="pill" href="#home-class-cardio">Cardio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-toggle="pill" href="#home-class-crossfit">Crossfit</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-toggle="pill" href="#home-class-powerlifting">Powerlifting</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-toggle="pill" href="#home-class-legday">Leg Day</a>
+                    </li>
+                </ul>
+                <div class="tab-content">
+                    <div id="home-class-all" class="container tab-pane p-0 active">
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-lg m-0">
+                                <thead class="bg-secondary text-white text-center">
+                                    <tr><th>Time</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th><th>Sunday</th></tr>
+                                </thead>
+                                <tbody class="text-center">
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">6.00am - 8.00am</th>
+                                        <td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">10.00am - 12.00pm</th>
+                                        <td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td></td>
+                                    </tr>
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">5.00pm - 7.00pm</th>
+                                        <td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">7.00pm - 9.00pm</th>
+                                        <td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div id="home-class-cardio" class="container tab-pane fade p-0">
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-lg m-0">
+                                <thead class="bg-secondary text-white text-center">
+                                    <tr><th>Time</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th><th>Sunday</th></tr>
+                                </thead>
+                                <tbody class="text-center">
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">6.00am - 8.00am</th>
+                                        <td class="bg-primary text-white"><h5 class="text-white">Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Cardio</h5>Trainer A</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">10.00am - 12.00pm</th>
+                                        <td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td></td>
+                                    </tr>
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">5.00pm - 7.00pm</th>
+                                        <td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">7.00pm - 9.00pm</th>
+                                        <td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div id="home-class-crossfit" class="container tab-pane fade p-0">
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-lg m-0">
+                                <thead class="bg-secondary text-white text-center">
+                                    <tr><th>Time</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th><th>Sunday</th></tr>
+                                </thead>
+                                <tbody class="text-center">
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">6.00am - 8.00am</th>
+                                        <td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">10.00am - 12.00pm</th>
+                                        <td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Crossfit</h5>Trainer B</td><td></td>
+                                    </tr>
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">5.00pm - 7.00pm</th>
+                                        <td class="bg-primary text-white"><h5 class="text-white">Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Crossfit</h5>Trainer B</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">7.00pm - 9.00pm</th>
+                                        <td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div id="home-class-powerlifting" class="container tab-pane fade p-0">
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-lg m-0">
+                                <thead class="bg-secondary text-white text-center">
+                                    <tr><th>Time</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th><th>Sunday</th></tr>
+                                </thead>
+                                <tbody class="text-center">
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">6.00am - 8.00am</th>
+                                        <td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">10.00am - 12.00pm</th>
+                                        <td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td></td>
+                                    </tr>
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">5.00pm - 7.00pm</th>
+                                        <td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">7.00pm - 9.00pm</th>
+                                        <td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Power Lifting</h5>Trainer C</td><td></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div id="home-class-legday" class="container tab-pane fade p-0">
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-lg m-0">
+                                <thead class="bg-secondary text-white text-center">
+                                    <tr><th>Time</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th><th>Sunday</th></tr>
+                                </thead>
+                                <tbody class="text-center">
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">6.00am - 8.00am</th>
+                                        <td><h5>Cardio</h5>Trainer A</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">10.00am - 12.00pm</th>
+                                        <td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td></td>
+                                    </tr>
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">5.00pm - 7.00pm</th>
+                                        <td><h5>Crossfit</h5>Trainer B</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="bg-secondary text-white align-middle">7.00pm - 9.00pm</th>
+                                        <td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Class Timetable End -->
+
+
+        <!-- BMI Calculation Start -->
+        <div class="container-fluid position-relative bmi my-5">
+            <div class="container">
+                <div class="row px-3 align-items-center">
+                    <div class="col-md-6">
+                        <div class="pr-md-3 d-none d-md-block">
+                            <h4 class="text-primary">Body Mass Index </h4>
+                            <h4 class="display-4 text-white font-weight-bold mb-4">What is BMI?</h4>
+                            <p class="m-0 text-white">Body Mass Index (BMI) is a simple measurement that uses your height and weight to determine if your weight is healthy. Calculate your BMI to understand where you stand and let our trainers help you reach your ideal fitness level.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 bg-secondary py-5">
+                        <div class="py-5 px-3">
+                            <h1 class="mb-4 text-white">Calculate your BMI</h1>
+                            <form id="bmiForm" onsubmit="return false;">
+                                <div class="form-row">
+                                    <div class="col form-group">
+                                        <input type="number" id="bmiWeight" class="form-control form-control-lg bg-dark text-white" placeholder="Weight (KG)" min="1" required>
+                                    </div>
+                                    <div class="col form-group">
+                                        <input type="number" id="bmiHeight" class="form-control form-control-lg bg-dark text-white" placeholder="Height (CM)" min="1" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="col form-group">
+                                        <input type="number" id="bmiAge" class="form-control form-control-lg bg-dark text-white" placeholder="Age" min="1" max="120" required>
+                                    </div>
+                                    <div class="col form-group">
+                                        <select id="bmiGender" class="custom-select custom-select-lg bg-dark text-muted" required>
+                                            <option value="">Gender</option>
+                                            <option value="male">Male</option>
+                                            <option value="female">Female</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="col">
+                                        <button type="button" class="btn btn-lg btn-block btn-dark border-light" onclick="calculateBMI()">Calculate Now</button>
+                                    </div>
+                                </div>
+                            </form>
+                            <div id="bmiResult" class="mt-4 text-center" style="display:none;">
+                                <div class="p-4 rounded" style="background: rgba(0,0,0,0.4);">
+                                    <h3 class="text-white mb-1">Your BMI: <span id="bmiValue" class="text-primary font-weight-bold"></span></h3>
+                                    <h4 id="bmiCategory" class="mb-2"></h4>
+                                    <p id="bmiMessage" class="text-white mb-0"></p>
+                                    <div class="mt-3" style="position:relative; height:30px; border-radius:15px; overflow:hidden; background: linear-gradient(to right, #3498db 0%, #2ecc71 25%, #f1c40f 50%, #e67e22 75%, #e74c3c 100%);">
+                                        <div id="bmiPointer" style="position:absolute; top:-2px; width:4px; height:34px; background:#fff; border-radius:2px; transition: left 0.5s ease;"></div>
+                                    </div>
+                                    <div class="d-flex justify-content-between mt-1">
+                                        <small class="text-muted">Underweight</small>
+                                        <small class="text-muted">Normal</small>
+                                        <small class="text-muted">Overweight</small>
+                                        <small class="text-muted">Obese</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- BMI Calculation End -->
+
+
+        <!-- Team Start -->
+        <div class="container pt-5 team">
+            <div class="d-flex flex-column text-center mb-5">
+                <h4 class="text-primary font-weight-bold">Our Trainers</h4>
+                <h4 class="display-4 font-weight-bold">Meet Our Expert Trainers</h4>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-5">
+                    <div class="card border-0 bg-secondary text-center text-white">
+                        <img class="card-img-top" src="img/team-1.jpg" alt="">
+                        <div class="card-social d-flex align-items-center justify-content-center">
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                        <div class="card-body bg-secondary">
+                            <h4 class="card-title text-primary">Trainer Name</h4>
+                            <p class="card-text">Trainer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-5">
+                    <div class="card border-0 bg-secondary text-center text-white">
+                        <img class="card-img-top" src="img/team-2.jpg" alt="">
+                        <div class="card-social d-flex align-items-center justify-content-center">
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                        <div class="card-body bg-secondary">
+                            <h4 class="card-title text-primary">Trainer Name</h4>
+                            <p class="card-text">Trainer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-5">
+                    <div class="card border-0 bg-secondary text-center text-white">
+                        <img class="card-img-top" src="img/team-3.jpg" alt="">
+                        <div class="card-social d-flex align-items-center justify-content-center">
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                        <div class="card-body bg-secondary">
+                            <h4 class="card-title text-primary">Trainer Name</h4>
+                            <p class="card-text">Trainer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-5">
+                    <div class="card border-0 bg-secondary text-center text-white">
+                        <img class="card-img-top" src="img/team-4.jpg" alt="">
+                        <div class="card-social d-flex align-items-center justify-content-center">
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                        <div class="card-body bg-secondary">
+                            <h4 class="card-title text-primary">Trainer Name</h4>
+                            <p class="card-text">Trainer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Team End -->
+
+
+        <!-- Testimonial Start -->
+        <div class="container-fluid position-relative testimonial my-5">
+            <div class="container">
+                <div class="row px-3 align-items-center">
+                    <div class="col-md-6 bg-secondary">
+                        <div class="d-flex align-items-center px-3" style="min-height: 450px;">
+                            <div id="carouselId" class="carousel slide" data-ride="carousel">
+                                <ol class="carousel-indicators">
+                                    <li data-target="#carouselId" data-slide-to="0" class="active"></li>
+                                    <li data-target="#carouselId" data-slide-to="1"></li>
+                                    <li data-target="#carouselId" data-slide-to="2"></li>
+                                </ol>
+                                <div class="carousel-inner" role="listbox">
+                                    <div class="carousel-item active">
+                                        <div class="d-flex align-items-center mb-4 text-white">
+                                            <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center" style="width:80px; height:80px; min-width:80px;"><i class="fas fa-user fa-2x text-white"></i></div>
+                                            <div class="pl-4">
+                                                <h4 class="text-primary">Rajesh Kumar</h4>
+                                                <p class="m-0">Software Engineer</p>
+                                            </div>
+                                        </div>
+                                        <div class="testimonial-text position-relative border bg-dark text-white mb-5 p-4">
+                                            C-Fitness Center has completely transformed my lifestyle. The trainers are incredibly knowledgeable and the equipment is top-notch. Best gym in Kollamkode without a doubt!
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <div class="d-flex align-items-center mb-4 text-white">
+                                            <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center" style="width:80px; height:80px; min-width:80px;"><i class="fas fa-user fa-2x text-white"></i></div>
+                                            <div class="pl-4">
+                                                <h4 class="text-primary">Priya Sundaram</h4>
+                                                <p class="m-0">Business Owner</p>
+                                            </div>
+                                        </div>
+                                        <div class="testimonial-text position-relative border bg-dark text-white mb-5 p-4">
+                                            I've been a member for over a year and the results speak for themselves. The friendly atmosphere and professional guidance make every session enjoyable and effective.
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <div class="d-flex align-items-center mb-4 text-white">
+                                            <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center" style="width:80px; height:80px; min-width:80px;"><i class="fas fa-user fa-2x text-white"></i></div>
+                                            <div class="pl-4">
+                                                <h4 class="text-primary">Arun Selvam</h4>
+                                                <p class="m-0">College Student</p>
+                                            </div>
+                                        </div>
+                                        <div class="testimonial-text position-relative border bg-dark text-white mb-5 p-4">
+                                            Amazing gym with great facilities! The morning and evening sessions fit perfectly with my college schedule. The trainers really care about your progress.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="pl-md-3 d-none d-md-block">
+                            <h4 class="text-primary">Testimonial</h4>
+                            <h4 class="display-4 mb-4 text-white font-weight-bold">What Our Members Say?</h4>
+                            <p class="m-0 text-white">Don't just take our word for it. Hear from our satisfied members who have transformed their bodies and lives at C-Fitness Center, Kollamkode.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Testimonial End -->
+
+
+        <!-- Stats Counter Start -->
+        <div class="stats-section py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                        <div class="stat-box">
+                            <i class="fas fa-users"></i>
+                            <div class="stat-number" data-target="500">0</div>
+                            <div class="stat-label">Active Members</div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                        <div class="stat-box">
+                            <i class="fas fa-dumbbell"></i>
+                            <div class="stat-number" data-target="50">0</div>
+                            <div class="stat-label">Equipment Types</div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                        <div class="stat-box">
+                            <i class="fas fa-award"></i>
+                            <div class="stat-number" data-target="10">0</div>
+                            <div class="stat-label">Expert Trainers</div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="stat-box">
+                            <i class="fas fa-clock"></i>
+                            <div class="stat-number" data-target="5">0</div>
+                            <div class="stat-label">Years of Experience</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Stats Counter End -->
+
+
+        <!-- Blog Start -->
+        <div class="container pt-5">
+            <div class="d-flex flex-column text-center mb-5">
+                <h4 class="text-primary font-weight-bold">Fitness Tips & Blog</h4>
+                <h4 class="display-4 font-weight-bold">Stay Motivated, Stay Fit</h4>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-5 blog-item">
+                    <img class="img-fluid mb-4" src="img/blog-1.jpg" alt="Diet Planning">
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="d-flex align-items-center justify-content-center rounded-circle bg-primary text-white" style="width: 80px; height: 80px; min-width:80px;">
+                            <i class="fas fa-utensils fa-2x"></i>
+                        </div>
+                        <div class="pl-3">
+                            <h3 class="font-weight-bold">The Perfect Diet Plan for Gym Beginners</h3>
+                            <div class="d-flex">
+                                <small class="mr-2 text-muted"><i class="fa fa-user"></i> C-Fitness</small>
+                                <small class="mr-2 text-muted"><i class="fa fa-folder"></i> Diet & Nutrition</small>
+                            </div>
+                        </div>
+                    </div>
+                    <p>A good body starts in the kitchen. Eat 5-6 small meals a day with lean protein (chicken, eggs, paneer), complex carbs (brown rice, oats), and healthy fats (nuts, ghee). Drink 3-4 litres of water daily. Avoid junk food, sugar, and processed snacks. Your diet is 70% of your results - train hard, eat smart!</p>
+                </div>
+                <div class="col-lg-6 mb-5 blog-item">
+                    <img class="img-fluid mb-4" src="img/blog-2.jpg" alt="Discipline">
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="d-flex align-items-center justify-content-center rounded-circle bg-primary text-white" style="width: 80px; height: 80px; min-width:80px;">
+                            <i class="fas fa-brain fa-2x"></i>
+                        </div>
+                        <div class="pl-3">
+                            <h3 class="font-weight-bold">Discipline is the Key to Fitness Success</h3>
+                            <div class="d-flex">
+                                <small class="mr-2 text-muted"><i class="fa fa-user"></i> C-Fitness</small>
+                                <small class="mr-2 text-muted"><i class="fa fa-folder"></i> Motivation</small>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Motivation gets you started, but discipline keeps you going. Show up every day even when you don't feel like it. Set a fixed gym time, follow your workout plan, sleep 7-8 hours, and stay consistent. Results don't come overnight - they come from months of dedicated effort. Your body achieves what your mind believes!</p>
+                </div>
+            </div>
+        </div>
+        <!-- Blog End -->
+
+
+        <!-- Membership Pricing Start -->
+        <div class="container py-5">
+            <div class="d-flex flex-column text-center mb-5">
+                <h4 class="text-primary font-weight-bold">Membership Plans</h4>
+                <h4 class="display-4 font-weight-bold">Choose Your Plan</h4>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="pricing-card">
+                        <div class="pricing-icon"><i class="fas fa-walking"></i></div>
+                        <h4>ENTRY PLAN</h4>
+                        <div class="price">&#8377;1,000<span>Advance Payment</span></div>
+                        <div class="pricing-divider"></div>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Gym Floor Access</li>
+                            <li><i class="fas fa-check"></i> Basic Equipment</li>
+                            <li><i class="fas fa-check"></i> Morning & Evening Batch</li>
+                            <li><i class="fas fa-times"></i> Personal Trainer</li>
+                            <li><i class="fas fa-times"></i> Diet Plan</li>
+                            <li><i class="fas fa-times"></i> Supplements Guide</li>
+                        </ul>
+                        <a href="#" class="pricing-btn" onclick="showSection('contact'); return false;">Get Started</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="pricing-card featured">
+                        <div class="pricing-badge">POPULAR</div>
+                        <div class="pricing-icon"><i class="fas fa-dumbbell"></i></div>
+                        <h4>MONTHLY PLAN</h4>
+                        <div class="price">&#8377;500<span>Per Month</span></div>
+                        <div class="pricing-divider"></div>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Full Gym Access</li>
+                            <li><i class="fas fa-check"></i> All Equipment</li>
+                            <li><i class="fas fa-check"></i> Morning & Evening Batch</li>
+                            <li><i class="fas fa-check"></i> Locker Facility</li>
+                            <li><i class="fas fa-times"></i> Personal Trainer</li>
+                            <li><i class="fas fa-times"></i> Diet Plan</li>
+                        </ul>
+                        <a href="#" class="pricing-btn" onclick="showSection('contact'); return false;">Get Started</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="pricing-card">
+                        <div class="pricing-icon"><i class="fas fa-crown"></i></div>
+                        <h4>VIP PLAN</h4>
+                        <div class="price" style="font-size:1.8rem;">Contact Admin</div>
+                        <div class="pricing-divider"></div>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Unlimited Gym Access</li>
+                            <li><i class="fas fa-check"></i> All Equipment</li>
+                            <li><i class="fas fa-check"></i> Custom Workout Plan</li>
+                            <li><i class="fas fa-check"></i> Diet Consultation</li>
+                            <li><i class="fas fa-check"></i> Progress Tracking</li>
+                            <li><i class="fas fa-check"></i> Priority Support</li>
+                        </ul>
+                        <a href="tel:+919677446616" class="pricing-btn"><i class="fas fa-phone-alt mr-2"></i>Call Admin</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="pricing-card">
+                        <div class="pricing-icon"><i class="fas fa-user-tie"></i></div>
+                        <h4>PERSONAL TRAINER</h4>
+                        <div class="price" style="font-size:1.8rem;">Contact Admin</div>
+                        <div class="pricing-divider"></div>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Dedicated Personal Trainer</li>
+                            <li><i class="fas fa-check"></i> Custom Diet & Workout Plan</li>
+                            <li><i class="fas fa-check"></i> One-on-One Training</li>
+                            <li><i class="fas fa-check"></i> Supplements Guide</li>
+                            <li><i class="fas fa-check"></i> Body Transformation</li>
+                            <li><i class="fas fa-check"></i> 24/7 Support</li>
+                        </ul>
+                        <a href="tel:+919677446616" class="pricing-btn"><i class="fas fa-phone-alt mr-2"></i>Call Admin</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Membership Pricing End -->
+
+    </div>
+    <!-- ==================== END HOME SECTION ==================== -->
+
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <div class="section" id="section-about">
+
+        <!-- Page Header Start -->
+        <div class="container-fluid page-header mb-5">
+            <div class="d-flex flex-column align-items-center justify-content-center pt-0 pt-lg-5" style="min-height: 400px">
+                <h4 class="display-4 mb-3 mt-0 mt-lg-5 text-white text-uppercase font-weight-bold">About Us</h4>
+                <div class="d-inline-flex">
+                    <p class="m-0 text-white"><a class="text-white" href="#" onclick="showSection('home'); return false;">Home</a></p>
+                    <p class="m-0 text-white px-2">/</p>
+                    <p class="m-0 text-white">About Us</p>
+                </div>
+            </div>
+        </div>
+        <!-- Page Header End -->
+
+        <!-- About Start -->
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img class="img-fluid mb-4 mb-lg-0" src="img/about.jpg" alt="Image">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-4 font-weight-bold mb-4">About C-Fitness Center</h2>
+                    <p>C-Fitness Center is Kollamkode's premier fitness destination, offering world-class equipment, expert trainers, and a motivating environment to help you achieve your fitness goals.</p>
+                    <div class="row py-2">
+                        <div class="col-sm-6">
+                            <i class="flaticon-barbell display-2 text-primary"></i>
+                            <h4 class="font-weight-bold">Certified GYM Center</h4>
+                            <p>Professional equipment and certified trainers for your fitness journey</p>
+                        </div>
+                        <div class="col-sm-6">
+                            <i class="flaticon-medal display-2 text-primary"></i>
+                            <h4 class="font-weight-bold">Trusted by 500+ Members</h4>
+                            <p>Join our growing community of fitness enthusiasts in Kollamkode</p>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-lg px-4 btn-outline-primary" onclick="showSection('contact'); return false;">Contact Us</a>
+                </div>
+            </div>
+        </div>
+        <!-- About End -->
+
+        <!-- Features Start -->
+        <div class="container-fluid my-5">
+            <div class="row">
+                <div class="col-lg-4 p-0">
+                    <div class="d-flex align-items-center bg-secondary text-white px-5" style="min-height: 300px;">
+                        <i class="flaticon-training display-3 text-primary mr-3"></i>
+                        <div class="">
+                            <h2 class="text-white mb-3">Progression</h2>
+                            <p>Track your fitness journey with structured programs that ensure consistent progress and measurable results.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 p-0">
+                    <div class="d-flex align-items-center bg-primary text-white px-5" style="min-height: 300px;">
+                        <i class="flaticon-weightlifting display-3 text-secondary mr-3"></i>
+                        <div class="">
+                            <h2 class="text-white mb-3">Workout</h2>
+                            <p>Customized workout plans tailored to your body type and goals. From strength training to cardio, we cover it all.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 p-0">
+                    <div class="d-flex align-items-center bg-secondary text-white px-5" style="min-height: 300px;">
+                        <i class="flaticon-treadmill display-3 text-primary mr-3"></i>
+                        <div class="">
+                            <h2 class="text-white mb-3">Nutrition</h2>
+                            <p>Get expert diet and nutrition guidance to complement your training and maximize your results.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Features End -->
+
+        <!-- Team Start -->
+        <div class="container pt-5 team">
+            <div class="d-flex flex-column text-center mb-5">
+                <h4 class="text-primary font-weight-bold">Our Trainers</h4>
+                <h4 class="display-4 font-weight-bold">Meet Our Expert Trainers</h4>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-5">
+                    <div class="card border-0 bg-secondary text-center text-white">
+                        <img class="card-img-top" src="img/team-1.jpg" alt="">
+                        <div class="card-social d-flex align-items-center justify-content-center">
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                        <div class="card-body bg-secondary">
+                            <h4 class="card-title text-primary">Trainer Name</h4>
+                            <p class="card-text">Trainer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-5">
+                    <div class="card border-0 bg-secondary text-center text-white">
+                        <img class="card-img-top" src="img/team-2.jpg" alt="">
+                        <div class="card-social d-flex align-items-center justify-content-center">
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                        <div class="card-body bg-secondary">
+                            <h4 class="card-title text-primary">Trainer Name</h4>
+                            <p class="card-text">Trainer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-5">
+                    <div class="card border-0 bg-secondary text-center text-white">
+                        <img class="card-img-top" src="img/team-3.jpg" alt="">
+                        <div class="card-social d-flex align-items-center justify-content-center">
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                        <div class="card-body bg-secondary">
+                            <h4 class="card-title text-primary">Trainer Name</h4>
+                            <p class="card-text">Trainer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-5">
+                    <div class="card border-0 bg-secondary text-center text-white">
+                        <img class="card-img-top" src="img/team-4.jpg" alt="">
+                        <div class="card-social d-flex align-items-center justify-content-center">
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                        <div class="card-body bg-secondary">
+                            <h4 class="card-title text-primary">Trainer Name</h4>
+                            <p class="card-text">Trainer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Team End -->
+
+    </div>
+    <!-- ==================== END ABOUT SECTION ==================== -->
+
+
+    <!-- ==================== FEATURES SECTION ==================== -->
+    <div class="section" id="section-features">
+
+        <!-- Page Header Start -->
+        <div class="container-fluid page-header mb-5">
+            <div class="d-flex flex-column align-items-center justify-content-center pt-0 pt-lg-5" style="min-height: 400px">
+                <h4 class="display-4 mb-3 mt-0 mt-lg-5 text-white text-uppercase font-weight-bold">Our Features</h4>
+                <div class="d-inline-flex">
+                    <p class="m-0 text-white"><a class="text-white" href="#" onclick="showSection('home'); return false;">Home</a></p>
+                    <p class="m-0 text-white px-2">/</p>
+                    <p class="m-0 text-white">Our Features</p>
+                </div>
+            </div>
+        </div>
+        <!-- Page Header End -->
+
+        <!-- GYM Feature Start -->
+        <div class="container feature pt-5">
+            <div class="d-flex flex-column text-center mb-5">
+                <h4 class="text-primary font-weight-bold">Why Choose C-Fitness?</h4>
+                <h4 class="display-4 font-weight-bold">Benefits of Joining C-Fitness Center</h4>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/feature-1.jpg" alt="Image">
+                            <i class="flaticon-barbell"></i>
+                        </div>
+                        <div class="col-sm-7">
+                            <h4 class="font-weight-bold">Expert Training Guidance</h4>
+                            <p>Our certified trainers provide personalized instructions and live demonstrations to perfect your form and maximize your results safely.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/feature-2.jpg" alt="Image">
+                            <i class="flaticon-training"></i>
+                        </div>
+                        <div class="col-sm-7">
+                            <h4 class="font-weight-bold">Flexible Schedule</h4>
+                            <p>With morning and evening sessions available Monday through Saturday, we fit perfectly into your daily routine. Plan your workouts around your life.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/feature-3.jpg" alt="Image">
+                            <i class="flaticon-trends"></i>
+                        </div>
+                        <div class="col-sm-7">
+                            <h4 class="font-weight-bold">Modern Equipment</h4>
+                            <p>State-of-the-art gym equipment including cardio machines, free weights, cable machines, and functional training zones for a complete workout experience.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/feature-4.jpg" alt="Image">
+                            <i class="flaticon-support"></i>
+                        </div>
+                        <div class="col-sm-7">
+                            <h4 class="font-weight-bold">Supportive Community</h4>
+                            <p>Join a motivating community of fitness enthusiasts in Kollamkode. Our members support and inspire each other to push beyond their limits every day.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- GYM Feature End -->
+
+        <!-- Testimonial Start -->
+        <div class="container-fluid position-relative testimonial mt-5" style="margin-bottom: 90px;">
+            <div class="container">
+                <div class="row px-3 align-items-center">
+                    <div class="col-md-6 bg-secondary">
+                        <div class="d-flex align-items-center px-3" style="min-height: 450px;">
+                            <div id="carouselIdFeatures" class="carousel slide" data-ride="carousel">
+                                <ol class="carousel-indicators">
+                                    <li data-target="#carouselIdFeatures" data-slide-to="0" class="active"></li>
+                                    <li data-target="#carouselIdFeatures" data-slide-to="1"></li>
+                                    <li data-target="#carouselIdFeatures" data-slide-to="2"></li>
+                                </ol>
+                                <div class="carousel-inner" role="listbox">
+                                    <div class="carousel-item active">
+                                        <div class="d-flex align-items-center mb-4 text-white">
+                                            <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center" style="width:80px; height:80px; min-width:80px;"><i class="fas fa-user fa-2x text-white"></i></div>
+                                            <div class="pl-4">
+                                                <h4 class="text-primary">Rajesh Kumar</h4>
+                                                <p class="m-0">Software Engineer</p>
+                                            </div>
+                                        </div>
+                                        <div class="testimonial-text position-relative border bg-dark text-white mb-5 p-4">
+                                            C-Fitness Center has completely transformed my lifestyle. The trainers are incredibly knowledgeable and the equipment is top-notch. Best gym in Kollamkode!
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <div class="d-flex align-items-center mb-4 text-white">
+                                            <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center" style="width:80px; height:80px; min-width:80px;"><i class="fas fa-user fa-2x text-white"></i></div>
+                                            <div class="pl-4">
+                                                <h4 class="text-primary">Priya Sundaram</h4>
+                                                <p class="m-0">Business Owner</p>
+                                            </div>
+                                        </div>
+                                        <div class="testimonial-text position-relative border bg-dark text-white mb-5 p-4">
+                                            I've been a member for over a year and the results speak for themselves. The friendly atmosphere and professional guidance make every session enjoyable.
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <div class="d-flex align-items-center mb-4 text-white">
+                                            <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center" style="width:80px; height:80px; min-width:80px;"><i class="fas fa-user fa-2x text-white"></i></div>
+                                            <div class="pl-4">
+                                                <h4 class="text-primary">Arun Selvam</h4>
+                                                <p class="m-0">College Student</p>
+                                            </div>
+                                        </div>
+                                        <div class="testimonial-text position-relative border bg-dark text-white mb-5 p-4">
+                                            Amazing gym with great facilities! The morning and evening sessions fit perfectly with my college schedule. The trainers really care about your progress.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="pl-md-3 d-none d-md-block">
+                            <h4 class="text-primary">Testimonial</h4>
+                            <h4 class="display-4 mb-4 text-white font-weight-bold">What Our Members Say?</h4>
+                            <p class="m-0 text-white">Don't just take our word for it. Hear from our satisfied members who have transformed their bodies and lives at C-Fitness Center, Kollamkode.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Testimonial End -->
+
+    </div>
+    <!-- ==================== END FEATURES SECTION ==================== -->
+
+
+    <!-- ==================== CLASSES SECTION ==================== -->
+    <div class="section" id="section-classes">
+
+        <!-- Page Header Start -->
+        <div class="container-fluid page-header mb-5">
+            <div class="d-flex flex-column align-items-center justify-content-center pt-0 pt-lg-5" style="min-height: 400px">
+                <h4 class="display-4 mb-3 mt-0 mt-lg-5 text-white text-uppercase font-weight-bold">Gym Classes</h4>
+                <div class="d-inline-flex">
+                    <p class="m-0 text-white"><a class="text-white" href="#" onclick="showSection('home'); return false;">Home</a></p>
+                    <p class="m-0 text-white px-2">/</p>
+                    <p class="m-0 text-white">Gym Classes</p>
+                </div>
+            </div>
+        </div>
+        <!-- Page Header End -->
+
+        <!-- Gym Class Start -->
+        <div class="container gym-class mb-5" style="margin-top: 90px;">
+            <div class="row px-3">
+                <div class="col-md-6 p-0">
+                    <div class="gym-class-box d-flex flex-column align-items-end justify-content-center bg-primary text-right text-white py-5 px-5">
+                        <i class="flaticon-six-pack"></i>
+                        <h3 class="display-4 mb-3 text-white font-weight-bold">Body Building</h3>
+                        <p>
+                            Build your dream physique with our expert trainers and state-of-the-art equipment at C-Fitness Center.
+                            Personalized workout plans designed to help you achieve maximum muscle growth and strength.
+                        </p>
+                        <a href="#" class="btn btn-lg btn-outline-light mt-4 px-4" onclick="showSection('contact'); return false;">Join Now</a>
+                    </div>
+                </div>
+                <div class="col-md-6 p-0">
+                    <div class="gym-class-box d-flex flex-column align-items-start justify-content-center bg-secondary text-left text-white py-5 px-5">
+                        <i class="flaticon-bodybuilding"></i>
+                        <h3 class="display-4 mb-3 text-white font-weight-bold">Muscle Building</h3>
+                        <p>
+                            Sculpt and define your muscles with targeted training programs. Our certified trainers will guide you
+                            through progressive overload techniques for optimal muscle development and toning.
+                        </p>
+                        <a href="#" class="btn btn-lg btn-outline-light mt-4 px-4" onclick="showSection('contact'); return false;">Join Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Gym Class End -->
+
+        <!-- Class Timetable Start -->
+        <div class="container gym-feature py-5">
+            <div class="d-flex flex-column text-center mb-5">
+                <h4 class="text-primary font-weight-bold">Class Timetable</h4>
+                <h4 class="display-4 font-weight-bold">Working Hours and Class Time</h4>
+            </div>
+            <div class="tab-class">
+                <ul class="nav nav-pills justify-content-center mb-4">
+                    <li class="nav-item">
+                        <a class="nav-link active" data-toggle="pill" href="#class-all">All Classes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-toggle="pill" href="#class-cardio">Cardio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-toggle="pill" href="#class-crossfit">Crossfit</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-toggle="pill" href="#class-powerlifting">Powerlifting</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-toggle="pill" href="#class-legday">Leg Day</a>
+                    </li>
+                </ul>
+                <div class="tab-content">
+                    <div id="class-all" class="container tab-pane p-0 active">
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-lg m-0">
+                                <thead class="bg-secondary text-white text-center">
+                                    <tr><th>Time</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th><th>Sunday</th></tr>
+                                </thead>
+                                <tbody class="text-center">
+                                    <tr><th class="bg-secondary text-white align-middle">6.00am - 8.00am</th><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td></tr>
+                                    <tr><th class="bg-secondary text-white align-middle">10.00am - 12.00pm</th><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td></tr>
+                                    <tr><th class="bg-secondary text-white align-middle">5.00pm - 7.00pm</th><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td></tr>
+                                    <tr><th class="bg-secondary text-white align-middle">7.00pm - 9.00pm</th><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div id="class-cardio" class="container tab-pane fade p-0">
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-lg m-0">
+                                <thead class="bg-secondary text-white text-center"><tr><th>Time</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th><th>Sunday</th></tr></thead>
+                                <tbody class="text-center">
+                                    <tr><th class="bg-secondary text-white align-middle">6.00am - 8.00am</th><td class="bg-primary text-white"><h5 class="text-white">Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Cardio</h5>Trainer A</td></tr>
+                                    <tr><th class="bg-secondary text-white align-middle">10.00am - 12.00pm</th><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td></tr>
+                                    <tr><th class="bg-secondary text-white align-middle">5.00pm - 7.00pm</th><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td></tr>
+                                    <tr><th class="bg-secondary text-white align-middle">7.00pm - 9.00pm</th><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div id="class-crossfit" class="container tab-pane fade p-0">
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-lg m-0">
+                                <thead class="bg-secondary text-white text-center"><tr><th>Time</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th><th>Sunday</th></tr></thead>
+                                <tbody class="text-center">
+                                    <tr><th class="bg-secondary text-white align-middle">6.00am - 8.00am</th><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td></tr>
+                                    <tr><th class="bg-secondary text-white align-middle">10.00am - 12.00pm</th><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td></tr>
+                                    <tr><th class="bg-secondary text-white align-middle">5.00pm - 7.00pm</th><td class="bg-primary text-white"><h5 class="text-white">Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Crossfit</h5>Trainer B</td></tr>
+                                    <tr><th class="bg-secondary text-white align-middle">7.00pm - 9.00pm</th><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div id="class-powerlifting" class="container tab-pane fade p-0">
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-lg m-0">
+                                <thead class="bg-secondary text-white text-center"><tr><th>Time</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th><th>Sunday</th></tr></thead>
+                                <tbody class="text-center">
+                                    <tr><th class="bg-secondary text-white align-middle">6.00am - 8.00am</th><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td></tr>
+                                    <tr><th class="bg-secondary text-white align-middle">10.00am - 12.00pm</th><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td></tr>
+                                    <tr><th class="bg-secondary text-white align-middle">5.00pm - 7.00pm</th><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td></tr>
+                                    <tr><th class="bg-secondary text-white align-middle">7.00pm - 9.00pm</th><td><h5>Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td><h5>Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td><td class="bg-primary text-white"><h5 class="text-white">Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div id="class-legday" class="container tab-pane fade p-0">
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-lg m-0">
+                                <thead class="bg-secondary text-white text-center"><tr><th>Time</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th><th>Sunday</th></tr></thead>
+                                <tbody class="text-center">
+                                    <tr><th class="bg-secondary text-white align-middle">6.00am - 8.00am</th><td><h5>Cardio</h5>Trainer A</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td></tr>
+                                    <tr><th class="bg-secondary text-white align-middle">10.00am - 12.00pm</th><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td><h5>Leg Day</h5>Trainer D</td></tr>
+                                    <tr><th class="bg-secondary text-white align-middle">5.00pm - 7.00pm</th><td><h5>Crossfit</h5>Trainer B</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td></tr>
+                                    <tr><th class="bg-secondary text-white align-middle">7.00pm - 9.00pm</th><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Cardio</h5>Trainer A</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Crossfit</h5>Trainer B</td><td class="bg-primary text-white"><h5 class="text-white">Leg Day</h5>Trainer D</td><td><h5>Power Lifting</h5>Trainer C</td><td><h5>Leg Day</h5>Trainer D</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Class Timetable End -->
+
+        <!-- BMI Calculation Start -->
+        <div class="container-fluid position-relative bmi mt-5" style="margin-bottom: 90px;">
+            <div class="container">
+                <div class="row px-3 align-items-center">
+                    <div class="col-md-6">
+                        <div class="pr-md-3 d-none d-md-block">
+                            <h4 class="text-primary">Body Mass Index </h4>
+                            <h4 class="display-4 text-white font-weight-bold mb-4">What is BMI?</h4>
+                            <p class="m-0 text-white">Body Mass Index (BMI) is a simple measurement that uses your height and weight to determine if your weight is healthy. Calculate your BMI and let our trainers help you reach your ideal fitness level.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 bg-secondary py-5">
+                        <div class="py-5 px-3">
+                            <h1 class="mb-4 text-white">Calculate your BMI</h1>
+                            <form id="bmiForm2" onsubmit="return false;">
+                                <div class="form-row">
+                                    <div class="col form-group">
+                                        <input type="number" id="bmiWeight2" class="form-control form-control-lg bg-dark text-white" placeholder="Weight (KG)" min="1" required>
+                                    </div>
+                                    <div class="col form-group">
+                                        <input type="number" id="bmiHeight2" class="form-control form-control-lg bg-dark text-white" placeholder="Height (CM)" min="1" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="col form-group">
+                                        <input type="number" id="bmiAge2" class="form-control form-control-lg bg-dark text-white" placeholder="Age" min="1" max="120" required>
+                                    </div>
+                                    <div class="col form-group">
+                                        <select id="bmiGender2" class="custom-select custom-select-lg bg-dark text-muted" required>
+                                            <option value="">Gender</option>
+                                            <option value="male">Male</option>
+                                            <option value="female">Female</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="col">
+                                        <button type="button" class="btn btn-lg btn-block btn-dark border-light" onclick="calculateBMI2()">Calculate Now</button>
+                                    </div>
+                                </div>
+                            </form>
+                            <div id="bmiResult2" class="mt-4 text-center" style="display:none;">
+                                <div class="p-4 rounded" style="background: rgba(0,0,0,0.4);">
+                                    <h3 class="text-white mb-1">Your BMI: <span id="bmiValue2" class="text-primary font-weight-bold"></span></h3>
+                                    <h4 id="bmiCategory2" class="mb-2"></h4>
+                                    <p id="bmiMessage2" class="text-white mb-0"></p>
+                                    <div class="mt-3" style="position:relative; height:30px; border-radius:15px; overflow:hidden; background: linear-gradient(to right, #3498db 0%, #2ecc71 25%, #f1c40f 50%, #e67e22 75%, #e74c3c 100%);">
+                                        <div id="bmiPointer2" style="position:absolute; top:-2px; width:4px; height:34px; background:#fff; border-radius:2px; transition: left 0.5s ease;"></div>
+                                    </div>
+                                    <div class="d-flex justify-content-between mt-1">
+                                        <small class="text-muted">Underweight</small>
+                                        <small class="text-muted">Normal</small>
+                                        <small class="text-muted">Overweight</small>
+                                        <small class="text-muted">Obese</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- BMI Calculation End -->
+
+    </div>
+    <!-- ==================== END CLASSES SECTION ==================== -->
+
+
+    <!-- ==================== GALLERY SECTION ==================== -->
+    <div class="section" id="section-gallery">
+
+        <!-- Page Header Start -->
+        <div class="container-fluid page-header mb-5">
+            <div class="d-flex flex-column align-items-center justify-content-center pt-0 pt-lg-5" style="min-height: 400px">
+                <h4 class="display-4 mb-3 mt-0 mt-lg-5 text-white text-uppercase font-weight-bold">Our Gallery</h4>
+                <div class="d-inline-flex">
+                    <p class="m-0 text-white"><a class="text-white" href="#" onclick="showSection('home'); return false;">Home</a></p>
+                    <p class="m-0 text-white px-2">/</p>
+                    <p class="m-0 text-white">Gallery</p>
+                </div>
+            </div>
+        </div>
+        <!-- Page Header End -->
+
+        <!-- Gallery Section Start -->
+        <div class="container pt-5">
+            <div class="d-flex flex-column text-center mb-5">
+                <h4 class="text-primary font-weight-bold">Our Gallery</h4>
+                <h4 class="display-4 font-weight-bold">Photos & Videos from C-Fitness Centre</h4>
+                <div class="section-title-bar"></div>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="text-center gallery-filter mb-5">
+                <button class="btn btn-outline-primary active" onclick="filterGallery('all', this)">All</button>
+                <button class="btn btn-outline-primary" onclick="filterGallery('gym', this)">Gym</button>
+                <button class="btn btn-outline-primary" onclick="filterGallery('training', this)">Training</button>
+                <button class="btn btn-outline-primary" onclick="filterGallery('equipment', this)">Equipment</button>
+            </div>
+
+            <!-- Photo Gallery -->
+            <div class="row" id="galleryGrid">
+                <div class="col-lg-4 col-md-6 gallery-card" data-category="gym">
+                    <div class="gallery-item" onclick="openLightbox(0)">
+                        <img src="img/carousel-1.jpg" alt="C-Fitness Centre Gym">
+                        <div class="gallery-overlay"><i class="fa fa-search-plus"></i></div>
+                        <div class="gallery-label">C-Fitness Centre - Main Area</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-card" data-category="gym">
+                    <div class="gallery-item" onclick="openLightbox(1)">
+                        <img src="img/carousel-2.jpg" alt="Workout Zone">
+                        <div class="gallery-overlay"><i class="fa fa-search-plus"></i></div>
+                        <div class="gallery-label">Workout Zone</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-card" data-category="training">
+                    <div class="gallery-item" onclick="openLightbox(2)">
+                        <img src="img/about.jpg" alt="Training Session">
+                        <div class="gallery-overlay"><i class="fa fa-search-plus"></i></div>
+                        <div class="gallery-label">Training Session</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-card" data-category="equipment">
+                    <div class="gallery-item" onclick="openLightbox(3)">
+                        <img src="img/feature-1.jpg" alt="Strength Equipment">
+                        <div class="gallery-overlay"><i class="fa fa-search-plus"></i></div>
+                        <div class="gallery-label">Strength Equipment</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-card" data-category="equipment">
+                    <div class="gallery-item" onclick="openLightbox(4)">
+                        <img src="img/feature-2.jpg" alt="Training Area">
+                        <div class="gallery-overlay"><i class="fa fa-search-plus"></i></div>
+                        <div class="gallery-label">Training Area</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-card" data-category="training">
+                    <div class="gallery-item" onclick="openLightbox(5)">
+                        <img src="img/feature-3.jpg" alt="Cardio Zone">
+                        <div class="gallery-overlay"><i class="fa fa-search-plus"></i></div>
+                        <div class="gallery-label">Cardio Zone</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-card" data-category="equipment">
+                    <div class="gallery-item" onclick="openLightbox(6)">
+                        <img src="img/feature-4.jpg" alt="Free Weights Section">
+                        <div class="gallery-overlay"><i class="fa fa-search-plus"></i></div>
+                        <div class="gallery-label">Free Weights Section</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-card" data-category="training">
+                    <div class="gallery-item" onclick="openLightbox(7)">
+                        <img src="img/blog-1.jpg" alt="Group Training">
+                        <div class="gallery-overlay"><i class="fa fa-search-plus"></i></div>
+                        <div class="gallery-label">Group Training</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-card" data-category="gym">
+                    <div class="gallery-item" onclick="openLightbox(8)">
+                        <img src="img/blog-2.jpg" alt="Gym Interior">
+                        <div class="gallery-overlay"><i class="fa fa-search-plus"></i></div>
+                        <div class="gallery-label">Gym Interior</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Gallery Section End -->
+
+        <!-- Google Maps Street View Start -->
+        <div class="container py-5">
+            <div class="d-flex flex-column text-center mb-5">
+                <h4 class="text-primary font-weight-bold">Virtual Tour</h4>
+                <h4 class="display-4 font-weight-bold">Explore C-Fitness Centre</h4>
+                <div class="section-title-bar"></div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="streetview-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!4v1700000000000!6m8!1m7!1sCIHM0ogKEICAgIDysZXrcg!2m2!1d8.2905015!2d77.1121368!3f0!4f0!5f0.7820865974627469" width="100%" height="400" style="border:0; border-radius:8px;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                    <h5 class="mt-3 font-weight-bold text-center">360 Street View</h5>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="streetview-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1000!2d77.1121368!3d8.2905015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b05ab189facd375%3A0xbc308e5398808bd8!2sC-Fitness%20Center!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="400" style="border:0; border-radius:8px;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                    <h5 class="mt-3 font-weight-bold text-center">Location Map</h5>
+                </div>
+            </div>
+        </div>
+        <!-- Google Maps Street View End -->
+
+        <!-- Google Maps Photos Embed Start -->
+        <div class="container pb-5">
+            <div class="d-flex flex-column text-center mb-5">
+                <h4 class="text-primary font-weight-bold">From Google Maps</h4>
+                <h4 class="display-4 font-weight-bold">Member Reviews & Photos</h4>
+                <div class="section-title-bar"></div>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center mb-4">
+                    <a href="https://www.google.com/maps/place/C-Fitness+Center/@8.290456,77.1121701,17z/data=!4m6!3m5!1s0x3b05ab189facd375:0xbc308e5398808bd8!8m2!3d8.2905015!4d77.1121368!16s%2Fg%2F11hh6k60h9" target="_blank" class="btn btn-lg btn-outline-primary px-5 py-3" style="border-radius:30px; font-weight:600; letter-spacing:1px;">
+                        <i class="fab fa-google mr-2"></i> View All Photos & Reviews on Google Maps
+                    </a>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card border-0 bg-secondary text-white h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center mr-3" style="width:50px; height:50px;"><i class="fa fa-user text-white"></i></div>
+                                <div>
+                                    <h5 class="text-primary mb-0">Arun Kumar</h5>
+                                    <div class="text-warning"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                </div>
+                            </div>
+                            <p class="mb-0">"Best gym in Kollamkode area! The trainers are very professional and the equipment is well maintained. Highly recommended for anyone serious about fitness."</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card border-0 bg-secondary text-white h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center mr-3" style="width:50px; height:50px;"><i class="fa fa-user text-white"></i></div>
+                                <div>
+                                    <h5 class="text-primary mb-0">Priya M</h5>
+                                    <div class="text-warning"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                </div>
+                            </div>
+                            <p class="mb-0">"Excellent gym with a clean environment and good atmosphere. The trainers give personal attention and help you achieve your fitness goals effectively."</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card border-0 bg-secondary text-white h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center mr-3" style="width:50px; height:50px;"><i class="fa fa-user text-white"></i></div>
+                                <div>
+                                    <h5 class="text-primary mb-0">Suresh R</h5>
+                                    <div class="text-warning"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+                                </div>
+                            </div>
+                            <p class="mb-0">"Great gym with all modern equipment. The morning and evening batch timings are very convenient. Worth every penny for the quality training you get here."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Google Maps Photos Embed End -->
+
+    </div>
+    <!-- ==================== END GALLERY SECTION ==================== -->
+
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <div class="section" id="section-contact">
+
+        <!-- Page Header Start -->
+        <div class="container-fluid page-header mb-5">
+            <div class="d-flex flex-column align-items-center justify-content-center pt-0 pt-lg-5" style="min-height: 400px">
+                <h4 class="display-4 mb-3 mt-0 mt-lg-5 text-white text-uppercase font-weight-bold">Contact Us</h4>
+                <div class="d-inline-flex">
+                    <p class="m-0 text-white"><a class="text-white" href="#" onclick="showSection('home'); return false;">Home</a></p>
+                    <p class="m-0 text-white px-2">/</p>
+                    <p class="m-0 text-white">Contact Us</p>
+                </div>
+            </div>
+        </div>
+        <!-- Page Header End -->
+
+        <!-- Contact Start -->
+        <div class="container pt-5">
+            <div class="d-flex flex-column text-center mb-5">
+                <h4 class="text-primary font-weight-bold">Get In Touch</h4>
+                <h4 class="display-4 font-weight-bold">Contact C-Fitness Center</h4>
+            </div>
+            <div class="row px-3 pb-2">
+                <div class="col-sm-4 text-center mb-3">
+                    <i class="fa fa-2x fa-map-marker-alt mb-3 text-primary"></i>
+                    <h4 class="font-weight-bold">Address</h4>
+                    <p>Kannanagam, Junction, Kollamkode, Tamil Nadu 629160</p>
+                </div>
+                <div class="col-sm-4 text-center mb-3">
+                    <i class="fa fa-2x fa-phone-alt mb-3 text-primary"></i>
+                    <h4 class="font-weight-bold">Phone</h4>
+                    <p>+91 96774 46616</p>
+                </div>
+                <div class="col-sm-4 text-center mb-3">
+                    <i class="far fa-2x fa-envelope mb-3 text-primary"></i>
+                    <h4 class="font-weight-bold">Email</h4>
+                    <p>info@cfitnesscenter.in</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 pb-5">
+                    <iframe style="width: 100%; height: 392px;" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3945.8!2d77.1121368!3d8.2905015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b05ab189facd375%3A0xbc308e5398808bd8!2sC-Fitness%20Center!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+                </div>
+                <div class="col-md-6 pb-5">
+                    <div class="contact-form">
+                        <div id="success"></div>
+                        <form name="sentMessage" id="contactForm" novalidate="novalidate">
+                            <div class="control-group">
+                                <input type="text" class="form-control" id="name" placeholder="Your Name" required="required" data-validation-required-message="Please enter your name" />
+                                <p class="help-block text-danger"></p>
+                            </div>
+                            <div class="control-group">
+                                <input type="email" class="form-control" id="email" placeholder="Your Email" required="required" data-validation-required-message="Please enter your email" />
+                                <p class="help-block text-danger"></p>
+                            </div>
+                            <div class="control-group">
+                                <input type="text" class="form-control" id="subject" placeholder="Subject" required="required" data-validation-required-message="Please enter a subject" />
+                                <p class="help-block text-danger"></p>
+                            </div>
+                            <div class="control-group">
+                                <textarea class="form-control" rows="6" id="message" placeholder="Message" required="required" data-validation-required-message="Please enter your message"></textarea>
+                                <p class="help-block text-danger"></p>
+                            </div>
+                            <div>
+                                <button class="btn btn-outline-primary" type="submit" id="sendMessageButton">Send Message</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Contact End -->
+
+    </div>
+    <!-- ==================== END CONTACT SECTION ==================== -->
+
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <span class="lightbox-nav lightbox-prev" onclick="navigateLightbox(-1)"><i class="fa fa-chevron-left"></i></span>
+        <img id="lightbox-img" src="" alt="Gallery Image">
+        <span class="lightbox-nav lightbox-next" onclick="navigateLightbox(1)"><i class="fa fa-chevron-right"></i></span>
+    </div>
+
+
+    <!-- Footer Start -->
+    <div class="footer container-fluid mt-5 py-5 px-sm-3 px-md-5 text-white">
+        <div class="row pt-5">
+            <div class="col-lg-4 col-md-6 mb-5">
+                <img src="img/logo.png" alt="C-Fitness Centre" class="footer-logo">
+                <h4 class="text-white font-weight-bold mb-2">C-Fitness Centre</h4>
+                <p class="footer-tagline">Transform Your Body. Transform Your Life.</p>
+                <div class="mt-3">
+                    <div class="footer-contact-item"><i class="fa fa-map-marker-alt"></i><span>Kannanagam, Junction, Kollamkode, Tamil Nadu 629160</span></div>
+                    <div class="footer-contact-item"><i class="fa fa-phone-alt"></i><span><a href="tel:+919677446616" class="text-white">+91 96774 46616</a></span></div>
+                    <div class="footer-contact-item"><i class="fa fa-envelope"></i><span>info@cfitnesscenter.in</span></div>
+                </div>
+                <div class="d-flex justify-content-start mt-4">
+                    <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-instagram"></i></a>
+                    <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="#"><i class="fab fa-youtube"></i></a>
+                    <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 40px; height: 40px;" href="https://wa.me/919677446616" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-6 mb-5">
+                <h4 class="text-primary mb-4">Quick Links</h4>
+                <div class="d-flex flex-column justify-content-start">
+                    <a class="text-white mb-2" href="#" onclick="showSection('home'); return false;"><i class="fa fa-angle-right mr-2"></i>Home</a>
+                    <a class="text-white mb-2" href="#" onclick="showSection('about'); return false;"><i class="fa fa-angle-right mr-2"></i>About Us</a>
+                    <a class="text-white mb-2" href="#" onclick="showSection('features'); return false;"><i class="fa fa-angle-right mr-2"></i>Features</a>
+                    <a class="text-white mb-2" href="#" onclick="showSection('classes'); return false;"><i class="fa fa-angle-right mr-2"></i>Classes</a>
+                    <a class="text-white mb-2" href="#" onclick="showSection('gallery'); return false;"><i class="fa fa-angle-right mr-2"></i>Gallery</a>
+                    <a class="text-white" href="#" onclick="showSection('contact'); return false;"><i class="fa fa-angle-right mr-2"></i>Contact</a>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h4 class="text-primary mb-4">Opening Hours</h4>
+                <div class="footer-hours-row"><span>Mon - Sat (Morning)</span><span>5:30 AM - 10:30 AM</span></div>
+                <div class="footer-hours-row"><span>Mon - Sat (Evening)</span><span>4:00 PM - 9:30 PM</span></div>
+                <div class="footer-hours-row"><span>Sunday</span><span style="color:#ff6b5b;">Rest for Muscles!</span></div>
+                <a href="tel:+919677446616" class="btn btn-outline-primary btn-block mt-4 py-2" style="border-radius:25px; font-weight:600; letter-spacing:1px;"><i class="fas fa-phone-alt mr-2"></i>Call Now</a>
+                <a href="https://wa.me/919677446616" target="_blank" class="btn btn-block mt-2 py-2 text-white" style="border-radius:25px; font-weight:600; letter-spacing:1px; background:#25D366;"><i class="fab fa-whatsapp mr-2"></i>WhatsApp Us</a>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h4 class="text-primary mb-4">Find Us</h4>
+                <div style="border-radius:10px; overflow:hidden; border:2px solid rgba(232,76,61,0.3);">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1000!2d77.1121368!3d8.2905015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b05ab189facd375%3A0xbc308e5398808bd8!2sC-Fitness%20Center!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <a href="https://www.google.com/maps/place/C-Fitness+Center/@8.290456,77.1121701,17z/" target="_blank" class="btn btn-outline-light btn-block mt-3 py-2" style="border-radius:25px; font-size:0.85rem;"><i class="fas fa-directions mr-2"></i>Get Directions</a>
+            </div>
+        </div>
+        <div class="container border-top pt-4 mt-3">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-left mb-2 mb-md-0">
+                    <p class="m-0 text-muted" style="font-size:0.9rem;">&copy; 2026 <a class="text-primary font-weight-bold" href="#">C-Fitness Centre</a>. </p>
+                </div>
+                <div class="col-md-6 text-center text-md-right">
+                    <p class="m-0 text-muted" style="font-size:0.9rem;">Designed with <i class="fas fa-heart text-primary"></i> by <a class="text-primary font-weight-bold" href="#">Luvan</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-outline-primary back-to-top"><i class="fa fa-angle-double-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
